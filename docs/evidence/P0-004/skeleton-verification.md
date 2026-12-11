@@ -25,7 +25,7 @@ Skills заранее не создаём — это изображало бы �
 | Путь | Ожидание | Факт |
 |---|---|---|
 | `README.md` | Обновлён честно под skeleton | Есть; статус/установка без ложного «CLI уже работает» |
-| `pyproject.toml` | Метаданные `phase0-calculator` 1.0.0, Python >=3.14, extra `dev` | Есть; без `[project.scripts]` до P0-007 |
+| `pyproject.toml` | Метаданные `phase0-calculator` 1.0.0; `setuptools.build_meta`; Python `>=3.14,<3.15`; extra `dev` | Есть; без `[project.scripts]` до P0-007 |
 | `.github/` | Каталог есть | Есть + README: шаблоны/CI позже |
 | `.cursor/rules/` | Project rule(s) | Есть `phase0-skeleton.mdc` |
 | `.cursor/skills/` | Отсутствует | Отсутствует |
@@ -45,8 +45,8 @@ Skills заранее не создаём — это изображало бы �
 
 ## Own Attempt (заполняет ученик)
 
-- [v] Просмотрела структуру каталогов и pyproject.toml.
-- [v] Понимаю: skeleton ≠ рабочий CLI; .cursor/skills/ не создаём до P0-018.
-- [v] Режимы Cursor: Agent
-- [v] Приняла от Agent: каркас каталогов, pyproject.toml, evidence
-- [v] Отклонила / изменила: не создавала Skills
+- [x] Просмотрела структуру каталогов и pyproject.toml.
+- [x] Понимаю: skeleton ≠ рабочий CLI; .cursor/skills/ не создаём до P0-018.
+- [x] Режимы Cursor: Agent
+- [x] Приняла от Agent: каркас каталогов, pyproject.toml, evidence
+- [x] Отклонила / изменила: не создавала Skills; по review заменён hatchling → setuptools, сужен requires-python

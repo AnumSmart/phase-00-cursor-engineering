@@ -19,7 +19,8 @@ Issue: https://github.com/AnumSmart/phase-00-cursor-engineering/issues/4
 | 1 | Список корневых путей skeleton | Совпадает с контрактом Issue | См. `skeleton-verification.md` | OK |
 | 2 | Проверка skills | `.cursor/skills/` нет | Нет | OK |
 | 3 | Нет фиктивного «всё работает» | README/placeholders честные | CLI отложен до P0-007; README обновлён | OK |
-| 4 | `python -m pip install -e ".[dev]"` | Пакет ставится; CLI может отсутствовать | Успех; import `__version__==1.0.0`; `phase0-calc` отсутствует | OK |
+| 4 | `python -m pip install -e ".[dev]"` | Пакет ставится через `setuptools.build_meta`; CLI может отсутствовать | Успех после правки review; import `__version__==1.0.0`; `phase0-calc` отсутствует | OK |
+| 5 | `pyproject.toml` build-system / requires-python | `setuptools.build_meta`; `>=3.14,<3.15` | Соответствует §5 спецификации (после review fix) | OK |
 
 ## Editable install probe
 
