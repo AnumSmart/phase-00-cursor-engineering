@@ -1,0 +1,13 @@
+---
+description: PHASE 0 canonical skeleton boundaries (P0-004)
+alwaysApply: true
+---
+
+# PHASE 0 skeleton
+
+- Репозиторий на стадии bootstrap: каркас каталогов есть, полный CLI/тесты/CI появляются по Issues.
+- Не утверждать, что пустые placeholders уже «работают».
+- Не создавать `.cursor/skills/` до P0-018 SUPPORTED.
+- Не класть в Git: secrets, User Rules, machine-specific paths, chat history (см. P0-003).
+- Обычные PR — в ветку `dev`. Рабочие ветки: `feature|fix|docs|challenge/<issue>-<slug>`.
+- `UNKNOWN != PASS`. `Approved != Done`.

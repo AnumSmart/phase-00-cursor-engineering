@@ -10,9 +10,13 @@
 
 ## Статус
 
-Репозиторий находится на стадии bootstrap: созданы ветки `main`/`dev`, Developer Board и 28 Issues.
-Рабочий код, тесты и CI появятся по мере выполнения задач; до этого README описывает **целевой**
-контракт продукта, а не уже реализованное поведение.
+Канонический skeleton репозитория создан (P0-004): есть `pyproject.toml`, `src/phase0_calculator/`,
+`tests/`, `.cursor/rules/`, `.github/`, `prompts/`, `examples/` и `docs/`.
+
+Рабочий CLI `phase0-calc`, полноценные тесты и CI появятся по мере выполнения следующих Issues
+(начиная с P0-007). Разделы «Что делает CLI», «Установка» (команда `phase0-calc`) и «Проверка»
+ниже описывают **целевой** контракт продукта, а не уже гарантированное поведение после одного
+только bootstrap. Пустые placeholders **не** считаются работающими capabilities.
 
 ## Что делает CLI
 
@@ -44,13 +48,17 @@ phase0-calc <operation> <left> <right>
 
 ## Установка
 
+После P0-004 можно установить пакет в editable-режиме (метаданные и package skeleton).  
+Команда `phase0-calc` появится в **P0-007**; до этого её вызов будет ошибкой «команда не найдена».
+
 Linux / macOS:
 
 ```bash
 python3.14 -m venv .venv
 . .venv/bin/activate
 python -m pip install -e '.[dev]'
-phase0-calc add 2 3
+# после P0-007:
+# phase0-calc add 2 3
 ```
 
 Windows PowerShell:
@@ -59,10 +67,11 @@ Windows PowerShell:
 py -3.14 -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install -e ".[dev]"
-phase0-calc add 2 3
+# после P0-007:
+# phase0-calc add 2 3
 ```
 
-Ожидаемый вывод: `5`, exit code `0`.
+Целевой вывод CLI (после P0-007): `5`, exit code `0`.
 
 ## Проверка
 
@@ -92,8 +101,9 @@ phase-00-cursor-engineering/
 └── pyproject.toml
 ```
 
-Каталоги создаются соответствующими задачами. Отсутствие каталога означает, что задача ещё не
-выполнена, а не что он не нужен.
+После P0-004 перечисленные каталоги (кроме `AGENTS.md` — Issue P0-015) присутствуют как каркас.
+`.cursor/skills/` **не** создаётся до P0-018 SUPPORTED. Наличие папки не равно «функция уже
+проверена и работает».
 
 ## Как мы работаем
 
