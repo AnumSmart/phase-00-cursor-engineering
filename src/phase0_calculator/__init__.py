@@ -1,7 +1,6 @@
-"""Package skeleton for phase0-calculator.
+"""phase0_calculator: typed domain logic and CLI adapter."""
 
-Domain logic and CLI are implemented in later Issues (starting with P0-007).
-This module only reserves the package name and version metadata.
-"""
+from phase0_calculator.operations import add, divide, multiply, subtract
 
 __version__ = "1.0.0"
+__all__ = ["add", "subtract", "multiply", "divide", "__version__"]
