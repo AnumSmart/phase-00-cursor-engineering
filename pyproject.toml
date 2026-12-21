@@ -17,7 +17,8 @@ dev = [
     "ruff>=0.8",
 ]
 
-# CLI entry point `phase0-calc` is added in P0-007. Do not claim it works before that Issue.
+[project.scripts]
+phase0-calc = "phase0_calculator.cli:main"
 
 [tool.setuptools]
 package-dir = { "" = "src" }

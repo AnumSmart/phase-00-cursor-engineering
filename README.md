@@ -10,13 +10,12 @@
 
 ## Статус
 
-Канонический skeleton репозитория создан (P0-004): есть `pyproject.toml`, `src/phase0_calculator/`,
-`tests/`, `.cursor/rules/`, `.github/`, `prompts/`, `examples/` и `docs/`.
+Канонический skeleton создан (P0-004). CLI `phase0-calc` реализует четыре базовые операции
+(P0-007): `add`, `subtract`, `multiply`, `divide`.
 
-Рабочий CLI `phase0-calc`, полноценные тесты и CI появятся по мере выполнения следующих Issues
-(начиная с P0-007). Разделы «Что делает CLI», «Установка» (команда `phase0-calc`) и «Проверка»
-ниже описывают **целевой** контракт продукта, а не уже гарантированное поведение после одного
-только bootstrap. Пустые placeholders **не** считаются работающими capabilities.
+Полноценные pytest и CI появятся в следующих Issues (P0-008, P0-021). Раздел «Проверка»
+описывает **целевой** набор команд; до этих Issues не утверждается, что все проверки уже
+зелёные. Операции `modulo` и `abs-diff` в CLI ещё не входят.
 
 ## Что делает CLI
 
@@ -30,8 +29,6 @@ phase0-calc <operation> <left> <right>
 | `subtract` | `phase0-calc subtract 10 4` | `6` |
 | `multiply` | `phase0-calc multiply 6 7` | `42` |
 | `divide` | `phase0-calc divide 10 4` | `2.5` |
-| `modulo` | `phase0-calc modulo 10 3` | `1` |
-| `abs-diff` | `phase0-calc abs-diff 3 10` | `7` |
 
 Правила:
 
@@ -48,17 +45,13 @@ phase0-calc <operation> <left> <right>
 
 ## Установка
 
-После P0-004 можно установить пакет в editable-режиме (метаданные и package skeleton).  
-Команда `phase0-calc` появится в **P0-007**; до этого её вызов будет ошибкой «команда не найдена».
-
 Linux / macOS:
 
 ```bash
 python3.14 -m venv .venv
 . .venv/bin/activate
 python -m pip install -e '.[dev]'
-# после P0-007:
-# phase0-calc add 2 3
+phase0-calc add 2 3
 ```
 
 Windows PowerShell:
@@ -67,11 +60,10 @@ Windows PowerShell:
 py -3.14 -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install -e ".[dev]"
-# после P0-007:
-# phase0-calc add 2 3
+phase0-calc add 2 3
 ```
 
-Целевой вывод CLI (после P0-007): `5`, exit code `0`.
+Ожидаемый вывод: `5`, exit code `0`.
 
 ## Проверка
 
