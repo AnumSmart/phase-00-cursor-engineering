@@ -37,16 +37,16 @@ def test_fractional_operands() -> None:
 
 
 def test_division_by_zero() -> None:
-    with pytest.raises(CalculatorError, match="division by zero"):
+    with pytest.raises(CalculatorError, match="division by zero is not allowed"):
         divide(10.0, 0.0)
 
 
 def test_parse_rejects_nan_and_inf() -> None:
-    with pytest.raises(CalculatorError, match="non-finite"):
+    with pytest.raises(CalculatorError, match="non-finite number is not allowed"):
         parse_operand("nan")
-    with pytest.raises(CalculatorError, match="non-finite"):
+    with pytest.raises(CalculatorError, match="non-finite number is not allowed"):
         parse_operand("inf")
-    with pytest.raises(CalculatorError, match="non-finite"):
+    with pytest.raises(CalculatorError, match="non-finite number is not allowed"):
         parse_operand("-inf")
 
 

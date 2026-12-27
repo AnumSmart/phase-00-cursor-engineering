@@ -21,7 +21,7 @@ def multiply(left: float, right: float) -> float:
 
 def divide(left: float, right: float) -> float:
     if right == 0.0:
-        raise CalculatorError("division by zero")
+        raise CalculatorError("division by zero is not allowed")
     return _require_finite(left / right)
 
 

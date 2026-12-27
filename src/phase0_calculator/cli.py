@@ -33,7 +33,7 @@ def main(argv: Sequence[str] | None = None) -> int:
 
 def _run(args: list[str]) -> str:
     if len(args) != 3:
-        raise CalculatorError("expected: <operation> <left> <right>")
+        raise CalculatorError("expected exactly 3 arguments: <operation> <left> <right>")
     name, left_raw, right_raw = args
     operation = OPERATIONS.get(name)
     if operation is None:
