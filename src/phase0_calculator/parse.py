@@ -13,5 +13,5 @@ def parse_operand(raw: str) -> float:
     except ValueError as exc:
         raise CalculatorError(f"invalid number: {raw}") from exc
     if not math.isfinite(value):
-        raise CalculatorError("non-finite number is not allowed")
+        raise CalculatorError("non-finite number")
     return value

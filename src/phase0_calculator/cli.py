@@ -33,11 +33,13 @@ def main(argv: Sequence[str] | None = None) -> int:
 
 def _run(args: list[str]) -> str:
     if len(args) != 3:
-        raise CalculatorError("expected exactly 3 arguments: <operation> <left> <right>")
+        raise CalculatorError("expected: <operation> <left> <right>")
     name, left_raw, right_raw = args
     operation = OPERATIONS.get(name)
     if operation is None:
-        raise CalculatorError(f"unknown operation: {name}")
+        raise CalculatorError(
+            f"unknown operation: {name}; allowed: add, subtract, multiply, divide"
+        )
     left = parse_operand(left_raw)
     right = parse_operand(right_raw)
     return format_result(operation(left, right))
