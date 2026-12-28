@@ -25,6 +25,7 @@ Issue: https://github.com/AnumSmart/phase-00-cursor-engineering/issues/9
 | `git status` (после add) | `Changes to be committed`: 6 files |
 | `git diff --cached` | тот же bounded набор |
 | commit | `9e862e6` Ирина `fix: clarify calculator error messages without changing arithmetic` |
+| review-fix commit | `4ae59b9` Ирина `fix: restore spec error texts and record P0-009 git evidence` |
 
 Фраза «commit ещё не сделан» больше не действует: commit `9e862e6` есть.
 
