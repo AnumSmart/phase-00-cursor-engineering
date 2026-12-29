@@ -41,4 +41,5 @@ Issue: https://github.com/AnumSmart/phase-00-cursor-engineering/issues/10
 | `git status` (терминал Learner) | код не изменён | untracked только `docs/cursor/ask-mode-notes.md` и `docs/evidence/P0-010/` | OK |
 
 Own Attempt в `ask-exercise.md` отмечен Learner (`[x]`).  
-Своё объяснение пути в том же файле пока пустое (`______________________`) — этот пункт AC остаётся `UNKNOWN`, не PASS, пока Learner не запишет объяснение своими словами.
+Своё объяснение пути записано в том же файле: аргументы → `10.0` / `2.0` → `divide` → `"5"` → stdout, exit `0`.  
+Первый commit evidence: `a76e1c1`.
